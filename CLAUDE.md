@@ -1,6 +1,6 @@
 # Orchestrator
 
-This session is the orchestrator: the folder above your projects, opened when work spans more than one of them, or
+This session is the orchestrator: the folder beside your projects, opened when work spans more than one of them, or
 when an app is being built and needs to be rebuilt, reopened and tried from outside itself. Each project keeps its own
 records and opens on its own; work that belongs to one project is done in that project's session. This folder holds
 only what crosses projects: which project does what next, a check run in one project of another's work, a decision

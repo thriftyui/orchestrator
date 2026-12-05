@@ -1,6 +1,6 @@
 # Orchestrator
 
-A folder that sits above your projects, where one Claude Code session builds, runs and tries your desktop apps from
+A folder that sits beside your projects, where one Claude Code session builds, runs and tries your desktop apps from
 outside them. It is made to go with ThriftyUI's [Terminal and files](https://github.com/thriftyui/thriftyui/tree/main/templates/terminal-and-files)
 template. Free and open source, under the MIT licence.
 
@@ -35,7 +35,7 @@ reply as "Your request: ...", and the work is done from that. Your own words are
 
 ## Set it up
 
-1. Use this repository as a template, or copy it, into a folder above your projects (for example `~/Projects/orchestrator`).
+1. Use this repository as a template, or copy it, into a folder beside your projects (for example `~/Projects/orchestrator`, next to `~/Projects/my-app`).
 2. Open Claude Code there and trust the folder: the baseline plugin is installed from the marketplace the settings
    name. Node.js is needed for its hooks.
 3. Run `/baseline:init` to make `handoff.md`, `journals/`, `research/` and `ideas/`.
@@ -45,7 +45,7 @@ reply as "Your request: ...", and the work is done from that. Your own words are
 ## With Terminal and files
 
 1. Make your app from the [Terminal and files](https://github.com/thriftyui/thriftyui/tree/main/templates/terminal-and-files)
-   template, in its own folder below the orchestrator's.
+   template, in its own folder beside the orchestrator's.
 2. Start its development build there: `npm install`, then `npm run tauri dev`. The window opens with its test door.
 3. In the app, open a project; Claude Code starts in its terminal.
 4. In the orchestrator's session: `node scripts/test-door.mjs status --app <your app's id>` answers with the open
