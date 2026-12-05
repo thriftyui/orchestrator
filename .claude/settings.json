@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "thriftyui-plugins": {
+      "source": { "source": "github", "repo": "thriftyui/plugins" }
+    }
+  },
+  "enabledPlugins": {
+    "baseline@thriftyui-plugins": true
+  },
+  "autoMemoryEnabled": false,
+  "permissions": {
+    "deny": ["Agent", "Workflow"]
+  }
+}
